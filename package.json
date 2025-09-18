@@ -1,0 +1,29 @@
+{
+  "name": "eiec-website",
+  "version": "1.0.0",
+  "description": "Website for the Ethnicity and (In)Equality in Early Christianity (EIEC) project",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "nextjs",
+    "tailwindcss",
+    "eiec",
+    "early christianity",
+    "ethnicity",
+    "inequality"
+  ],
+  "author": "Matthijs den Dulk",
+  "license": "MIT"
+}
